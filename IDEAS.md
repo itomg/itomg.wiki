@@ -31,6 +31,5 @@ puts markdown.to_html
 | zebra stripes | are neat      |    $1 |
 
 ###### 更多用法参考：[Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#wiki-headers)
-
-###### Albicilla Wiki REST API 参考 [Parse.com](https://parse.com/docs/rest)
 ###### [Markdown Syntax](http://daringfireball.net/projects/markdown/syntax)
+###### Albicilla Wiki REST API 参考 [Parse.com](https://parse.com/docs/rest)
