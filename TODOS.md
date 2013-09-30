@@ -6,4 +6,23 @@
 #### learn how to debug in node
 ```
 use node debug, node-inspector
+https://github.com/node-inspector/node-inspector
+```
+#### npm 性能测试
+```
+一旦你有你的应用程序正常运行，你可能会问自己，你怎么可以监视它的性能和配置文件，以确保您的应用程序运行在最佳的速度。最简单的答案是一个卓越的服务，我称为Nodefly。
+
+用简单的一行代码Nodefly开始监视你的应用程序内存泄漏，测量redis用了多久，mongo查询和一堆其它很酷的东西。
+
+http://www.nodefly.com
+```
+#### npm
+```
+Node做最常见的事情之一是通过NPM安装软件包。Node有一个惊人的包管理器安装所有指定在你的package.json的manifest文件中的模块。然而，所有初学者都会碰上保持的package.json文件中您所使用的所有的模块都是最新版。
+
+这似乎是一个痛苦的过程，总是打开的package.json来更新新模块的依赖，但许多人不知道的是npm会为你做这个！
+
+非常简单运行 npm install – save module_name 然后 npm将自动更新你的package.json 包含正确的模块和版本，
+
+npm install - save module_name
 ```
