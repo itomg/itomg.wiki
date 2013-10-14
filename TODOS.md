@@ -1,3 +1,9 @@
+#### learn how to use 
+```
+htop（定位哪个进程的问题）
+iftop（是否有异常的流量和ip）
+iotop（定位 io 瓶颈）
+```
 #### learn how to debug in node
 ```
 use node debug, node-inspector
