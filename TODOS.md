@@ -3,6 +3,9 @@
 htop（定位哪个进程的问题）
 iftop（是否有异常的流量和ip）
 iotop（定位 io 瓶颈）
+
+http://www.zhihu.com/question/19653241
+#1 开启多个进程，每个进程绑定不同的端口，用反向代理服务器如 Nginx 做负载均衡，好处是我们可以借助强大的 Nginx 做一些过滤检查之类的操作，同时能够实现比较好的均衡策略，但坏处也是显而易见——我们引入了一个间接层。
 ```
 #### learn how to debug in node
 ```
