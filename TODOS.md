@@ -1,3 +1,7 @@
+#### node process.env
+```
+process.env.SOMETHING[DEBUG]
+```
 #### node
 ```
 http://www.zhihu.com/question/19653241
