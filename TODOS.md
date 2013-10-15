@@ -1,4 +1,4 @@
-#### node customs module
+#### node custom module
 ```
 modules/rest-api
 ```
